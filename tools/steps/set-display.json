@@ -1,1 +1,18 @@
-[{"click":"button:text-is('Settings')","wait":800},{"click":"button:text-is('Display')","wait":600}]
+[
+{
+"click": "text=#injected-wiki-demo",
+"wait": 600
+},
+{
+"click": "button:text-is('Settings')",
+"wait": 800
+},
+{
+"click": ":text-is('Display')",
+"wait": 700
+},
+{
+"eval": "(()=>{const re=/\\(?uid\\d+@[^\\s)]*\\)?/g;const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const hits=[];while(w.nextNode()){if(re.test(w.currentNode.nodeValue))hits.push(w.currentNode);re.lastIndex=0}for(const n of hits){const f=document.createDocumentFragment();let last=0,m;const s=n.nodeValue;re.lastIndex=0;while((m=re.exec(s))){f.append(s.slice(last,m.index));const b=document.createElement('span');b.textContent=m[0];b.style.filter='blur(5px)';f.append(b);last=m.index+m[0].length}f.append(s.slice(last));n.replaceWith(f)}})()",
+"wait": 300
+}
+]

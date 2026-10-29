@@ -36,7 +36,7 @@
   ]},
   "adding-a-network/4-services": {"src": "sd-services.png", "items": []},
   "using/1-main-window": {"src": "chat.png", "items": [
-    {"blur": [418, 67, 232, 16]},
+    {"blur": [418, 67, 266, 16]},
     {"box": [12, 82, 92, 18]}, {"num": 1, "at": [130, 91]},
     {"box": [20, 103, 142, 18]}, {"num": 2, "at": [185, 112]},
     {"box": [1090, 45, 186, 66]}, {"num": 3, "at": [1180, 140]},
@@ -46,7 +46,7 @@
     {"box": [968, 731, 32, 32]}, {"num": 7, "at": [984, 700]}
   ]},
   "using/2-commands-panel": {"src": "cmds.png", "items": [
-    {"blur": [418, 67, 232, 16]},
+    {"blur": [418, 67, 266, 16]},
     {"box": [929, 263, 338, 477]},
     {"arrow": [760, 640, 962, 742]}, {"label": "Click ? for the command list", "at": [560, 625]}
   ]},
@@ -70,7 +70,7 @@
   ]},
   "settings/2-message-filtering": {"src": "set-notifications.png", "crop": [220, 245, 840, 310], "items": []},
   "settings/3-theme": {"src": "set-theme.png", "crop": [220, 70, 840, 660], "items": [
-    {"blur": [418, 67, 232, 16]},
+    {"blur": [418, 67, 266, 16]},
     {"box": [391, 252, 540, 50]}, {"label": "One-click presets", "at": [800, 240]}
   ]},
   "settings/4-privacy": {"src": "set-privacy.png", "crop": [220, 260, 840, 280], "items": [
