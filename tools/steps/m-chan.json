@@ -1,0 +1,1 @@
+[{"click":"[title=\"Show server list\"]","wait":800},{"click":"text=#injected-wiki-demo","wait":1500}]

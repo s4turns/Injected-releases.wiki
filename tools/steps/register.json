@@ -1,0 +1,1 @@
+[{"click":"button:has-text('Register')"},{"fill":"input[autocomplete=username]","value":"yournick"},{"fill":"input[type=password]","value":"correct-horse-battery"},{"fill":"input[type=email]","value":"you@example.com","wait":3000}]

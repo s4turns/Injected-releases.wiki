@@ -1,0 +1,1 @@
+[{"click":"button:text-is('Settings')","wait":800},{"click":"button:text-is('Display')","wait":600}]

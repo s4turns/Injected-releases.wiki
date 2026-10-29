@@ -1,0 +1,2 @@
+[{"click":"text=#injected-wiki-demo","wait":800},{"click":"textarea, input[placeholder^='Message']"},
+ {"type":"/query NickServ"},{"press":"Enter","wait":2500}]

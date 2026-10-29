@@ -1,0 +1,6 @@
+[{"click":"text=#injected-wiki-demo","wait":800},
+ {"click":"textarea, input[placeholder^='Message']"},
+ {"type":"Hello from the Injected wiki demo!"},{"press":"Enter","wait":1200},
+ {"type":"/me waves"},{"press":"Enter","wait":1200},
+ {"press":"Control+b"},{"type":"bold"},{"press":"Control+b"},{"type":" and "},{"press":"Control+k"},{"type":"04colour"},{"press":"Control+k"},{"type":" formatting works too"},{"press":"Enter","wait":1200},
+ {"type":"/hueg Injected"},{"press":"Enter","wait":8000}]

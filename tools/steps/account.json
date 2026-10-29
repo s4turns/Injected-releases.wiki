@@ -1,0 +1,1 @@
+[{"click":"button:has-text('testerguy')","wait":600},{"click":"text=Account settings","wait":1200}]

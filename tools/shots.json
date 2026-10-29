@@ -1,0 +1,94 @@
+{
+  "getting-started/1-landing": {"src": "landing.png", "crop": [0, 0, 1280, 520], "items": [
+    {"box": [410, 452, 191, 37]}, {"num": 1, "at": [380, 470]},
+    {"box": [1162, 11, 94, 37]}, {"num": 2, "at": [1210, 74]}
+  ]},
+  "getting-started/2-register": {"src": "register.png", "crop": [380, 140, 520, 530], "items": [
+    {"box": [644, 228, 133, 27]}, {"num": 1, "at": [822, 241]},
+    {"box": [503, 295, 274, 29]}, {"num": 2, "at": [822, 309]},
+    {"box": [503, 356, 274, 29]}, {"num": 3, "at": [822, 370]},
+    {"box": [503, 429, 274, 29]}, {"num": 4, "at": [822, 443]},
+    {"box": [490, 474, 300, 65]}, {"num": 5, "at": [822, 506]},
+    {"box": [503, 557, 274, 33]}, {"num": 6, "at": [822, 573]}
+  ]},
+  "installing/1-download": {"src": "download.png", "crop": [260, 110, 760, 290], "items": [
+    {"box": [469, 188, 140, 18]}, {"label": "Windows", "at": [650, 197]},
+    {"box": [469, 231, 120, 18]}, {"label": "Fedora", "at": [650, 240]},
+    {"box": [469, 273, 125, 18]}, {"label": "Ubuntu", "at": [650, 282]}
+  ]},
+  "plans/1-pricing": {"src": "pricing.png", "crop": [266, 84, 740, 716], "items": []},
+  "adding-a-network/0-empty": {"src": "after-login.png", "crop": [0, 0, 760, 300], "items": [
+    {"box": [206, 47, 18, 18]}, {"arrow": [330, 120, 232, 64]}, {"label": "Add a server", "at": [336, 128]}
+  ]},
+  "adding-a-network/1-connection": {"src": "sd-conn.png", "crop": [340, 70, 600, 660], "items": [
+    {"box": [401, 225, 470, 32]}, {"num": 1, "at": [905, 241]},
+    {"box": [642, 421, 72, 18]}, {"num": 2, "at": [905, 430]},
+    {"box": [401, 536, 470, 31]}, {"num": 3, "at": [905, 551]},
+    {"box": [800, 676, 79, 31]}, {"num": 4, "at": [910, 691]}
+  ]},
+  "adding-a-network/2-auth": {"src": "sd-auth.png", "crop": [360, 195, 560, 410], "items": [
+    {"box": [401, 408, 478, 112]}, {"label": "Optional: SASL login", "at": [600, 395]}
+  ]},
+  "adding-a-network/3-auto": {"src": "sd-auto.png", "crop": [360, 115, 560, 570], "items": [
+    {"box": [401, 278, 375, 30]}, {"num": 1, "at": [910, 292]},
+    {"box": [401, 335, 478, 31]}, {"num": 2, "at": [910, 350]},
+    {"box": [401, 394, 478, 84]}, {"num": 3, "at": [910, 436]}
+  ]},
+  "adding-a-network/4-services": {"src": "sd-services.png", "items": []},
+  "using/1-main-window": {"src": "chat.png", "items": [
+    {"blur": [418, 67, 232, 16]},
+    {"box": [12, 82, 92, 18]}, {"num": 1, "at": [130, 91]},
+    {"box": [20, 103, 142, 18]}, {"num": 2, "at": [185, 112]},
+    {"box": [1090, 45, 186, 66]}, {"num": 3, "at": [1180, 140]},
+    {"box": [253, 730, 627, 36]}, {"num": 4, "at": [560, 700]},
+    {"box": [888, 731, 32, 32]}, {"num": 5, "at": [904, 700]},
+    {"box": [928, 731, 32, 32]}, {"num": 6, "at": [944, 668]},
+    {"box": [968, 731, 32, 32]}, {"num": 7, "at": [984, 700]}
+  ]},
+  "using/2-commands-panel": {"src": "cmds.png", "items": [
+    {"blur": [418, 67, 232, 16]},
+    {"box": [929, 263, 338, 477]},
+    {"arrow": [760, 640, 962, 742]}, {"label": "Click ? for the command list", "at": [560, 625]}
+  ]},
+  "using/3-server-menu": {"src": "srvmenu.png", "crop": [0, 40, 560, 520], "items": [
+    {"box": [117, 91, 199, 449]},
+    {"label": "Right-click a network", "at": [340, 100]}, {"arrow": [338, 100, 108, 90]}
+  ]},
+  "using/4-mobile": {"src": "m-chan.png", "items": [
+    {"blur": [84, 82, 300, 34]},
+    {"box": [12, 4, 36, 36]}, {"num": 1, "at": [30, 70]},
+    {"box": [262, 4, 36, 36]}, {"num": 2, "at": [280, 70]}
+  ]},
+  "using/5-mobile-sidebar": {"src": "m-side.png", "items": []},
+  "text-art/1-examples": {"src": "art.png", "crop": [240, 140, 760, 300], "items": []},
+  "encryption/1-lock-button": {"src": "query.png", "crop": [640, 560, 640, 240], "items": [
+    {"box": [1122, 732, 32, 32]}, {"arrow": [1010, 650, 1116, 728]}, {"label": "E2E lock (private messages only)", "at": [700, 640]}
+  ]},
+  "settings/1-display": {"src": "set-display.png", "crop": [220, 115, 840, 570], "items": [
+    {"box": [233, 203, 136, 180]},
+    {"box": [391, 470, 330, 58]}, {"label": "Typing indicators", "at": [760, 494]}
+  ]},
+  "settings/2-message-filtering": {"src": "set-notifications.png", "crop": [220, 245, 840, 310], "items": []},
+  "settings/3-theme": {"src": "set-theme.png", "crop": [220, 70, 840, 660], "items": [
+    {"blur": [418, 67, 232, 16]},
+    {"box": [391, 252, 540, 50]}, {"label": "One-click presets", "at": [800, 240]}
+  ]},
+  "settings/4-privacy": {"src": "set-privacy.png", "crop": [220, 260, 840, 280], "items": [
+    {"box": [391, 389, 362, 18]}
+  ]},
+  "settings/5-moderation": {"src": "set-moderation.png", "crop": [220, 236, 840, 330], "items": []},
+  "account/1-user-menu": {"src": "usermenu.png", "crop": [760, 0, 520, 330], "items": [
+    {"box": [1135, 9, 133, 22]}, {"num": 1, "at": [1110, 20]},
+    {"box": [1083, 151, 170, 22]}, {"num": 2, "at": [1050, 162]},
+    {"box": [1083, 251, 170, 22]}, {"num": 3, "at": [1050, 262]}
+  ]},
+  "account/2-account-settings": {"src": "account.png", "crop": [410, 50, 460, 700], "items": [
+    {"box": [451, 619, 176, 28]}, {"label": "Add a YubiKey / FIDO2 key", "at": [640, 680]}, {"arrow": [640, 668, 600, 652]}
+  ]},
+  "troubleshooting/1-report-bug": {"src": "report.png", "items": [
+    {"box": [431, 299, 418, 33]}, {"num": 1, "at": [400, 315]},
+    {"box": [431, 342, 418, 118]}, {"num": 2, "at": [400, 400]},
+    {"box": [776, 467, 73, 20]}, {"num": 3, "at": [880, 477]},
+    {"box": [1026, 778, 118, 16]}, {"arrow": [1000, 690, 1070, 772]}, {"label": "Also in the status bar", "at": [870, 670]}
+  ]}
+}

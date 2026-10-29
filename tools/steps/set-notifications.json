@@ -1,0 +1,1 @@
+[{"click":"text=#injected-wiki-demo","wait":600},{"click":"button:text-is('Settings')","wait":800},{"click":":text-is('Notifications')","wait":700}]
